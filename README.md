@@ -2,7 +2,7 @@
 
 A platform for simulating API abuse patterns and testing defensive controls in real time.
 
-> **For authorized security testing only.** Only test APIs you own or have explicit written permission to test.
+> **For authorized security testing only.** Only test APIs you own or have explicit written permission to test. **Unauthorized use against third-party systems is strictly discouraged.**
 
 ---
 
