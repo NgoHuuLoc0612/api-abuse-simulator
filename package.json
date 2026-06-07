@@ -1,0 +1,23 @@
+{
+  "name": "api-abuse-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client",
+    "cli",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=server\" \"npm run dev --workspace=client\"",
+    "build:shared": "npm run build --workspace=shared",
+    "build": "npm run build:shared && npm run build --workspace=server && npm run build --workspace=client",
+    "cli": "npm run start --workspace=cli"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  },
+  "dependencies": {
+    "sql.js": "^1.14.1"
+  }
+}
